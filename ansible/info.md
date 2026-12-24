@@ -28,5 +28,6 @@ ansible master -i inventory/db -m debug -a "var=hostvars[inventory_hostname]" -J
 python3 ansible_vault_search_users.py --dir group_vars --vault-pass vault.txt -o ~/Documents/users.csv --csv
 
 python3 delete_from_ansible_vault.py --dir group_vars --vault-pass vault.txt -r "username"
-python3 delete_from_ansible_vault.py --dir /path/to/vault/files --vault-pass ~/.vault_pass.txt -f patterns.txt --check
+
+python3 delete_from_ansible_vault.py --dir /path/to/vault/files --vault-pass ~/.vault_pass.txt -f patterns.txt --check --diff
 ```
